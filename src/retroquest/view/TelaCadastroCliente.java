@@ -36,29 +36,37 @@ public class TelaCadastroCliente extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jPanel1.setBackground(new java.awt.Color(243, 244, 246));
+
         lblTitulo.setFont(new java.awt.Font("Dialog", 1, 32)); // NOI18N
+        lblTitulo.setForeground(new java.awt.Color(30, 64, 175));
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("Cadastro de Cliente");
 
         lblNome.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblNome.setForeground(new java.awt.Color(55, 65, 81));
         lblNome.setText("Nome");
 
         txtNome.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtNome.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblEmail.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblEmail.setForeground(new java.awt.Color(55, 65, 81));
         lblEmail.setText("Email");
 
         txtEmail.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtEmail.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblTelefone.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblTelefone.setForeground(new java.awt.Color(55, 65, 81));
         lblTelefone.setText("Telefone");
 
         txtTelefone.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtTelefone.setPreferredSize(new java.awt.Dimension(200, 30));
 
+        btnSalvar.setBackground(new java.awt.Color(37, 99, 235));
         btnSalvar.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnSalvar.setForeground(new java.awt.Color(255, 255, 255));
         btnSalvar.setText("Salvar");
         btnSalvar.setPreferredSize(new java.awt.Dimension(100, 40));
         btnSalvar.addActionListener(new java.awt.event.ActionListener() {
@@ -67,7 +75,9 @@ public class TelaCadastroCliente extends javax.swing.JFrame {
             }
         });
 
+        btnCancelar.setBackground(new java.awt.Color(255, 255, 255));
         btnCancelar.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnCancelar.setForeground(new java.awt.Color(37, 99, 235));
         btnCancelar.setText("Cancelar");
         btnCancelar.setPreferredSize(new java.awt.Dimension(100, 40));
         btnCancelar.addActionListener(new java.awt.event.ActionListener() {

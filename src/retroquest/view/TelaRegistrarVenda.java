@@ -84,21 +84,29 @@ public class TelaRegistrarVenda extends javax.swing.JFrame {
         btnFinalizarVenda = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setBackground(new java.awt.Color(243, 244, 246));
 
         lblTitulo.setFont(new java.awt.Font("Dialog", 1, 32)); // NOI18N
+        lblTitulo.setForeground(new java.awt.Color(30, 64, 175));
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("Registrar Venda");
 
         lblCliente.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblCliente.setForeground(new java.awt.Color(55, 65, 81));
         lblCliente.setText("Cliente");
 
+        cbCliente.setBackground(new java.awt.Color(255, 255, 255));
         cbCliente.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        cbCliente.setForeground(new java.awt.Color(55, 65, 81));
         cbCliente.setPreferredSize(new java.awt.Dimension(100, 40));
 
         lblJogo.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblJogo.setForeground(new java.awt.Color(55, 65, 81));
         lblJogo.setText("Jogo");
 
+        cbJogo.setBackground(new java.awt.Color(255, 255, 255));
         cbJogo.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        cbJogo.setForeground(new java.awt.Color(55, 65, 81));
         cbJogo.setPreferredSize(new java.awt.Dimension(100, 40));
         cbJogo.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -107,6 +115,7 @@ public class TelaRegistrarVenda extends javax.swing.JFrame {
         });
 
         lblQuantidade.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblQuantidade.setForeground(new java.awt.Color(55, 65, 81));
         lblQuantidade.setText("Quantidade");
 
         txtQuantidade.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
@@ -118,6 +127,7 @@ public class TelaRegistrarVenda extends javax.swing.JFrame {
         });
 
         lblPrecoUnitario.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblPrecoUnitario.setForeground(new java.awt.Color(55, 65, 81));
         lblPrecoUnitario.setText("Preço Unitário");
 
         txtPreco.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
@@ -129,6 +139,7 @@ public class TelaRegistrarVenda extends javax.swing.JFrame {
         });
 
         lblTotal.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblTotal.setForeground(new java.awt.Color(55, 65, 81));
         lblTotal.setText("Total da Venda");
 
         txtTotal.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
@@ -139,7 +150,9 @@ public class TelaRegistrarVenda extends javax.swing.JFrame {
             }
         });
 
+        btnFinalizarVenda.setBackground(new java.awt.Color(37, 99, 235));
         btnFinalizarVenda.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnFinalizarVenda.setForeground(new java.awt.Color(255, 255, 255));
         btnFinalizarVenda.setText("Finalizar Venda");
         btnFinalizarVenda.setPreferredSize(new java.awt.Dimension(200, 40));
         btnFinalizarVenda.addActionListener(new java.awt.event.ActionListener() {

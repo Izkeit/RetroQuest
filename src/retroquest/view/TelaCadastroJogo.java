@@ -41,29 +41,36 @@ public class TelaCadastroJogo extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        JPanel1.setBackground(new java.awt.Color(243, 244, 246));
+
         lblTitulo.setFont(new java.awt.Font("Dialog", 1, 32)); // NOI18N
+        lblTitulo.setForeground(new java.awt.Color(30, 64, 175));
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("Cadastro de Jogo");
 
         lblTituloJogo.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblTituloJogo.setForeground(new java.awt.Color(55, 65, 81));
         lblTituloJogo.setText("Título de jogo");
 
         txtTitulo.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtTitulo.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblAno.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblAno.setForeground(new java.awt.Color(55, 65, 81));
         lblAno.setText("Ano de lançamento");
 
         txtAno.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtAno.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblGenero.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblGenero.setForeground(new java.awt.Color(55, 65, 81));
         lblGenero.setText("Gênero");
 
         txtGenero.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtGenero.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblPrecoCompra.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblPrecoCompra.setForeground(new java.awt.Color(55, 65, 81));
         lblPrecoCompra.setText("Preço de compra");
 
         txtPrecoCompra.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
@@ -75,18 +82,22 @@ public class TelaCadastroJogo extends javax.swing.JFrame {
         });
 
         lblPrecoVenda.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblPrecoVenda.setForeground(new java.awt.Color(55, 65, 81));
         lblPrecoVenda.setText("Preço de venda");
 
         txtPrecoVenda.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtPrecoVenda.setPreferredSize(new java.awt.Dimension(200, 30));
 
         lblQtdEstoque.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblQtdEstoque.setForeground(new java.awt.Color(55, 65, 81));
         lblQtdEstoque.setText("Quantidade em estoque");
 
         txtQtdEstoque.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtQtdEstoque.setPreferredSize(new java.awt.Dimension(200, 30));
 
+        btnSalvar.setBackground(new java.awt.Color(37, 99, 235));
         btnSalvar.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnSalvar.setForeground(new java.awt.Color(255, 255, 255));
         btnSalvar.setText("Salvar");
         btnSalvar.setPreferredSize(new java.awt.Dimension(100, 40));
         btnSalvar.addActionListener(new java.awt.event.ActionListener() {
@@ -95,7 +106,9 @@ public class TelaCadastroJogo extends javax.swing.JFrame {
             }
         });
 
+        btnCancelar.setBackground(new java.awt.Color(255, 255, 255));
         btnCancelar.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnCancelar.setForeground(new java.awt.Color(37, 99, 235));
         btnCancelar.setText("Cancelar");
         btnCancelar.setPreferredSize(new java.awt.Dimension(100, 40));
         btnCancelar.addActionListener(new java.awt.event.ActionListener() {

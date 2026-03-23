@@ -41,11 +41,16 @@ public class TelaRelatorios extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jPanel1.setBackground(new java.awt.Color(243, 244, 246));
+
         lblTitulo.setFont(new java.awt.Font("Dialog", 1, 32)); // NOI18N
+        lblTitulo.setForeground(new java.awt.Color(30, 64, 175));
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("Relatórios");
 
+        btnClientes.setBackground(new java.awt.Color(37, 99, 235));
         btnClientes.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnClientes.setForeground(new java.awt.Color(255, 255, 255));
         btnClientes.setText("Listar Clientes");
         btnClientes.setPreferredSize(new java.awt.Dimension(150, 40));
         btnClientes.addActionListener(new java.awt.event.ActionListener() {
@@ -54,7 +59,9 @@ public class TelaRelatorios extends javax.swing.JFrame {
             }
         });
 
+        btnJogos.setBackground(new java.awt.Color(37, 99, 235));
         btnJogos.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnJogos.setForeground(new java.awt.Color(255, 255, 255));
         btnJogos.setText("Listar Jogos");
         btnJogos.setPreferredSize(new java.awt.Dimension(150, 40));
         btnJogos.addActionListener(new java.awt.event.ActionListener() {
@@ -63,7 +70,9 @@ public class TelaRelatorios extends javax.swing.JFrame {
             }
         });
 
+        btnVendas.setBackground(new java.awt.Color(37, 99, 235));
         btnVendas.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnVendas.setForeground(new java.awt.Color(255, 255, 255));
         btnVendas.setText("Listar Vendas");
         btnVendas.setPreferredSize(new java.awt.Dimension(150, 40));
         btnVendas.addActionListener(new java.awt.event.ActionListener() {
@@ -72,6 +81,7 @@ public class TelaRelatorios extends javax.swing.JFrame {
             }
         });
 
+        tblRelatorios.setBackground(new java.awt.Color(229, 231, 235));
         tblRelatorios.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null},
@@ -83,9 +93,12 @@ public class TelaRelatorios extends javax.swing.JFrame {
                 "Title 1", "Title 2", "Title 3", "Title 4"
             }
         ));
+        tblRelatorios.setGridColor(new java.awt.Color(209, 213, 219));
         jScrollPane1.setViewportView(tblRelatorios);
 
+        btnExibirFornecedores.setBackground(new java.awt.Color(37, 99, 235));
         btnExibirFornecedores.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnExibirFornecedores.setForeground(new java.awt.Color(255, 255, 255));
         btnExibirFornecedores.setText("Listar Fornecedores");
         btnExibirFornecedores.setPreferredSize(new java.awt.Dimension(150, 40));
         btnExibirFornecedores.addActionListener(new java.awt.event.ActionListener() {
@@ -94,7 +107,9 @@ public class TelaRelatorios extends javax.swing.JFrame {
             }
         });
 
+        btnExcluir.setBackground(new java.awt.Color(220, 38, 38));
         btnExcluir.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnExcluir.setForeground(new java.awt.Color(255, 255, 255));
         btnExcluir.setText("Excluir");
         btnExcluir.setPreferredSize(new java.awt.Dimension(150, 40));
         btnExcluir.addActionListener(new java.awt.event.ActionListener() {
