@@ -33,16 +33,20 @@ public class TelaLogin extends javax.swing.JFrame {
         setTitle("RetroQuest - Login");
         setResizable(false);
 
+        jPanel1.setBackground(new java.awt.Color(243, 244, 246));
         jPanel1.setPreferredSize(new java.awt.Dimension(800, 600));
 
         lblTitulo.setFont(new java.awt.Font("Dialog", 1, 36)); // NOI18N
+        lblTitulo.setForeground(new java.awt.Color(30, 64, 175));
         lblTitulo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblTitulo.setText("RetroQuest");
 
         lblUsuario.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblUsuario.setForeground(new java.awt.Color(55, 65, 81));
         lblUsuario.setText("Usuário:");
 
         lblSenha.setFont(new java.awt.Font("Dialog", 0, 14)); // NOI18N
+        lblSenha.setForeground(new java.awt.Color(55, 65, 81));
         lblSenha.setText("Senha:");
 
         txtUsuario.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
@@ -56,7 +60,9 @@ public class TelaLogin extends javax.swing.JFrame {
         txtSenha.setFont(new java.awt.Font("SansSerif", 0, 14)); // NOI18N
         txtSenha.setPreferredSize(new java.awt.Dimension(200, 30));
 
+        btnEntrar.setBackground(new java.awt.Color(37, 99, 235));
         btnEntrar.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnEntrar.setForeground(new java.awt.Color(255, 255, 255));
         btnEntrar.setText("Entrar");
         btnEntrar.setPreferredSize(new java.awt.Dimension(200, 30));
         btnEntrar.addActionListener(new java.awt.event.ActionListener() {

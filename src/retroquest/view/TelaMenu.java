@@ -31,11 +31,16 @@ public class TelaMenu extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jPanel1.setBackground(new java.awt.Color(243, 244, 246));
+
         jLabel1.setFont(new java.awt.Font("Dialog", 1, 32)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(30, 64, 175));
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setText("Menu Principal");
 
+        btnJogos.setBackground(new java.awt.Color(37, 99, 235));
         btnJogos.setFont(new java.awt.Font("Dialog", 0, 16)); // NOI18N
+        btnJogos.setForeground(new java.awt.Color(255, 255, 255));
         btnJogos.setText("Cadastrar  Jogos");
         btnJogos.setPreferredSize(new java.awt.Dimension(200, 40));
         btnJogos.addActionListener(new java.awt.event.ActionListener() {
@@ -44,7 +49,9 @@ public class TelaMenu extends javax.swing.JFrame {
             }
         });
 
+        btnClientes.setBackground(new java.awt.Color(37, 99, 235));
         btnClientes.setFont(new java.awt.Font("Dialog", 0, 16)); // NOI18N
+        btnClientes.setForeground(new java.awt.Color(255, 255, 255));
         btnClientes.setText("Clientes");
         btnClientes.setPreferredSize(new java.awt.Dimension(200, 40));
         btnClientes.addActionListener(new java.awt.event.ActionListener() {
@@ -53,7 +60,9 @@ public class TelaMenu extends javax.swing.JFrame {
             }
         });
 
+        btnVenda.setBackground(new java.awt.Color(37, 99, 235));
         btnVenda.setFont(new java.awt.Font("Dialog", 0, 16)); // NOI18N
+        btnVenda.setForeground(new java.awt.Color(255, 255, 255));
         btnVenda.setText("Registrar Venda");
         btnVenda.setPreferredSize(new java.awt.Dimension(200, 40));
         btnVenda.addActionListener(new java.awt.event.ActionListener() {
@@ -62,7 +71,9 @@ public class TelaMenu extends javax.swing.JFrame {
             }
         });
 
+        btnFornecedores.setBackground(new java.awt.Color(37, 99, 235));
         btnFornecedores.setFont(new java.awt.Font("Dialog", 0, 16)); // NOI18N
+        btnFornecedores.setForeground(new java.awt.Color(255, 255, 255));
         btnFornecedores.setText("Fornecedores");
         btnFornecedores.setPreferredSize(new java.awt.Dimension(200, 40));
         btnFornecedores.addActionListener(new java.awt.event.ActionListener() {
@@ -71,7 +82,9 @@ public class TelaMenu extends javax.swing.JFrame {
             }
         });
 
+        btnRelatorios.setBackground(new java.awt.Color(37, 99, 235));
         btnRelatorios.setFont(new java.awt.Font("Dialog", 0, 16)); // NOI18N
+        btnRelatorios.setForeground(new java.awt.Color(255, 255, 255));
         btnRelatorios.setText("Relatórios");
         btnRelatorios.setPreferredSize(new java.awt.Dimension(200, 40));
         btnRelatorios.addActionListener(new java.awt.event.ActionListener() {
